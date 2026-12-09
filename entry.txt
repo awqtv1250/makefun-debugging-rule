@@ -1,0 +1,1 @@
+Never trust exit 0 — re-read the record your command claimed to change, because a green status is a receipt, not proof the side effect happened.
